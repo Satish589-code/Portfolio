@@ -53,12 +53,7 @@ In `portfolioData.js`, update the `musicSrc` field:
 musicSrc: "/your-song.mp3",  // place file in /public folder
 ```
 
-## 🌐 Deployment
 
-```bash
-npm run build
-# Upload the /dist folder to Netlify, Vercel, or GitHub Pages
-```
 
 ## 🛠 Tech Stack
 
